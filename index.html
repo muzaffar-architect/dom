@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Частный жилой дом</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="3D-прогулка вокруг дома, размеры окон и дверей, планировка этажей">
+<meta property="og:title" content="Частный жилой дом">
+<meta property="og:description" content="Muzaffar Architect. 3D-прогулка, размеры, планировка этажей">
+<link rel="icon" href="icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl" aria-label="3D"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<div id="load"><img src="logo.webp" width="473" height="404" alt="Muzaffar Architect"><p id="loadT">Загрузка дома</p><i><b id="bar"></b></i></div>
+
+<header>
+  <a class="brand"><img src="mark.webp" width="454" height="292" alt="Muzaffar Architect"><span><b id="title">Частный жилой дом</b><small>Muzaffar Architect</small></span></a>
+  <div class="tools">
+    <button id="bNight" type="button"></button>
+    <button id="bSheets" type="button"></button>
+    <button id="bHelp" type="button" class="opt"></button>
+    <button id="bLang" type="button" aria-label="Til / Язык"><span data-l="uz">UZ</span><span data-l="ru">RU</span></button>
+  </div>
+</header>
+
+<div id="views" class="seg"></div>
+<nav id="nav" class="seg"></nav>
+<p id="hint"></p>
+
+<div id="aim"></div>
+<div id="tag"></div>
+<canvas id="map" width="300" height="420"></canvas>
+<div id="joy"><i></i></div>
+
+<section id="card" class="panel" hidden></section>
+<aside id="plan" class="panel" hidden></aside>
+
+<div id="sheet" class="over" hidden>
+  <div class="bar2"><b id="shT"></b><span><button type="button" id="shMinus" aria-label="−">−</button><button type="button" id="shPlus" aria-label="+">+</button><button type="button" id="shX"></button></span></div>
+  <div class="shB"><div id="shL"></div><div id="shV"><img id="shI" alt=""></div></div>
+</div>
+<div id="help" class="over" hidden><div class="box"></div></div>
+
+<script type="importmap">{"imports":{"three":"./three.js","three/addons/controls/OrbitControls.js":"./OrbitControls.js"}}</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
